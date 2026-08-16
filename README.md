@@ -41,3 +41,5 @@
 - [TibetTech Slack](https://tibettech.slack.com/messages/CDHUL2PR6/) (`#canon` channel)
 
 ## Resources
+
+- [foxue.ai](https://www.foxue.ai) - Open-source multilingual Buddhist text research platform with paragraph-level citations across Pali, Chinese, Sanskrit, and Tibetan scriptures.
